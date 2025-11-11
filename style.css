@@ -1,0 +1,510 @@
+body {
+  background: #0c0c0c;
+  color: white;
+  font-family: monospace;
+  font-weight: bold;
+  font-size: large;
+}
+
+* {
+  color: white;
+}
+
+a {
+  text-decoration: none;
+}
+
+header {
+  margin-left: -20px;
+  margin-right: -10px;
+  margin-top: -10px;
+  margin-bottom: 10px;
+}
+
+nav {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+}
+.contivio {
+  margin-left: -100px;
+}
+.nav-links {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+
+.home,
+.about,
+.services,
+.portf,
+.pages,
+.contact,
+.search {
+  margin-right: 10px;
+  margin-left: 10px;
+  margin-top: 20px;
+}
+
+.fa-magnifying-glass {
+  color: aqua;
+}
+.first {
+  background-image: linear-gradient(to left, #1e3c36, rgba(0, 0, 0, 0.8));
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  height: 600px;
+  width: 100%;
+}
+
+.creative {
+  position: absolute;
+  margin-top: 60px;
+  margin-left: 120px;
+  font-family: inherit;
+  color: #5dd2b9;
+  letter-spacing: 3px;
+  word-spacing: -6px;
+  font-size: 15px;
+}
+
+.weare {
+  font-size: 70px;
+  position: absolute;
+  font-family: Cambria, Cochin, Georgia, Times, "Times New Roman", serif;
+  margin-top: 80px;
+  margin-left: 120px;
+}
+
+.creative2 {
+  color: #5dd2b9;
+
+  font-family: Cambria, Cochin, Georgia, Times, "Times New Roman", serif;
+  font-size: 70px;
+}
+
+.up {
+  position: absolute;
+  width: 70px;
+  margin-top: 250px;
+  margin-left: 120px;
+  color: #5dd2b9;
+}
+
+.port {
+  float: right;
+  margin-left: 15px;
+  margin-top: -100px;
+  opacity: 60%;
+  border-radius: 10px 20px 30px 40px;
+}
+
+.text {
+  position: absolute;
+  margin-left: 120px;
+  margin-top: 270px;
+  max-width: 450px;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  color: dimgrey;
+}
+
+.fa-circle-play {
+  color: aqua;
+  position: absolute;
+  margin-left: 130px;
+  margin-top: 420px;
+  font-size: 48px;
+}
+
+.us {
+  position: absolute;
+  margin-left: 210px;
+  margin-top: 435px;
+  letter-spacing: 2px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 18px;
+}
+
+.hr2 {
+  position: absolute;
+  width: 100px;
+  margin-top: 465px;
+  margin-left: 210px;
+  color: grey;
+}
+
+.promotion {
+  position: absolute;
+  margin-left: 210px;
+  margin-top: 485px;
+  letter-spacing: 2px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 14px;
+  color: aqua;
+}
+
+.second {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  margin-left: 20px;
+  height: 600px;
+}
+
+.left1 {
+  margin-left: -30px;
+}
+
+.ourser {
+  font-family: inherit;
+  color: #5dd2b9;
+  letter-spacing: 3px;
+  word-spacing: -6px;
+  font-size: 15px;
+}
+
+.what {
+  font-family: Cambria, Cochin, Georgia, Times, "Times New Roman", serif;
+  font-size: 50px;
+  margin-top: 10px;
+}
+
+.what2 {
+  color: #5dd2b9;
+
+  font-family: Cambria, Cochin, Georgia, Times, "Times New Roman", serif;
+  font-size: 50px;
+}
+
+.hr3 {
+  position: absolute;
+  width: 75px;
+  margin-top: 9px;
+  margin-left: 10px;
+  color: #5dd2b9;
+  border: 1.5px solid;
+}
+
+.words {
+  max-width: 260px;
+  margin-top: 25px;
+  margin-left: 4px;
+  font-size: medium;
+}
+
+.button {
+  background-color: #5dd2b9;
+  border: none;
+  color: white;
+  padding: 15px 32px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 16px;
+  margin: 4px 2px;
+  cursor: pointer;
+}
+
+.middle1 {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  height: 300px;
+  gap: 20px;
+  margin-right: -470px;
+}
+
+.bring {
+  max-width: 200px;
+}
+
+.middle-down {
+  background-color: black;
+  background-size: 250px;
+  padding: 8px;
+  text-align: center;
+}
+
+.right1 {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  height: 300px;
+  gap: 20px;
+  margin-right: 250px;
+  margin-top: 20px;
+}
+
+.right-down {
+  background-image: linear-gradient(to bottom, #1e3c36, rgba(0, 0, 0, 0.8));
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  padding: 20px;
+  text-align: center;
+}
+
+.middle-up {
+  background-image: linear-gradient(to bottom, #1e3c36, rgba(0, 0, 0, 0.8));
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  padding: 20px;
+  text-align: center;
+}
+
+.right-up {
+  background-color: black;
+  background-size: 250px;
+  padding: 8px;
+  text-align: center;
+}
+
+.headphone {
+  background-color: rgb(24, 23, 23);
+  height: 600px;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+}
+
+.girl {
+  margin-top: 30px;
+  margin-left: -50px;
+  padding-top: 30px;
+}
+
+.about2 {
+  display: flex;
+  flex-direction: column;
+  margin-right: 400px;
+  margin-top: 20px;
+}
+
+.clean {
+  display: flex;
+  flex-direction: row;
+  gap: 50px;
+}
+
+.weare2 {
+  font-family: Cambria, Cochin, Georgia, Times, "Times New Roman", serif;
+  font-size: 50px;
+}
+
+.clean {
+  margin-top: 20px;
+}
+
+.creative3 {
+  color: #5dd2b9;
+}
+
+.us3 {
+  letter-spacing: 2px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 18px;
+  margin-bottom: 5px;
+  color: #5dd2b9;
+  margin-top: 30px;
+}
+
+.code {
+  margin-top: 20px;
+  margin-left: -40px;
+}
+
+.modern {
+  margin-top: 20px;
+  margin-left: -40px;
+}
+
+.ipsum {
+  margin-top: 70px;
+  margin-left: -200px;
+  max-width: 300px;
+  color: blanchedalmond;
+  font-family: "Times New Roman", Times, serif;
+}
+
+.ipsum2 {
+  margin-top: 70px;
+  margin-left: -200px;
+  max-width: 300px;
+  color: blanchedalmond;
+  font-family: "Times New Roman", Times, serif;
+}
+
+.projects {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  background-image: linear-gradient(to right, #1e3c36, rgba(0, 0, 0, 0.8));
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  height: 180px;
+  width: 100%;
+  padding-top: 30px;
+}
+
+.sideview {
+  
+  opacity: 30%;
+  position: absolute;
+  margin-left: 1470px;
+  
+  
+}
+
+.nums {
+  font-family: Arial, Helvetica, sans-serif;
+  color: #5dd2b9;
+  word-spacing: -6px;
+  font-size: 30px;
+  margin-left: 3px;
+  margin-top: 10px;
+}
+
+.plus {
+font-family: Arial, Helvetica, sans-serif;
+  color: white;
+  word-spacing: -6px;
+  font-size: 25px;
+  margin-left: 2px;
+
+}
+
+.donez {
+  font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  color: white;
+  word-spacing: -6px;
+  font-size: 16px;
+  margin-top: 6px;
+  word-spacing: 2px;
+}
+
+.g9{
+
+  
+  float: right;
+  margin-right: 250px;
+  
+
+}
+
+
+.g99 {
+
+  font-family: inherit;
+  color: #5dd2b9;
+  letter-spacing: 3px;
+  word-spacing: -6px;
+  font-size: 15px;
+}
+
+.weare222 {
+
+  font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+  color: white;
+  font-size: 25px;
+
+}
+
+.creative222 {
+
+ font-family: inherit;
+  color: #5dd2b9;
+  font-size: 25px;
+
+}
+
+.hr9 {
+  position: absolute;
+  width: 55px;
+  margin-top: 9px;
+  margin-left: 1px;
+  color: #5dd2b9;
+  border: 1.2px solid;
+}
+
+.end1 {
+
+  margin-left: 200px;
+}
+
+.g999 {
+
+  color:darkgrey;
+  font-family:'Times New Roman', Times, serif;
+  margin-top: 10px;
+  max-width: 700px;
+
+}
+
+
+.fa-check {
+  color: aqua;
+  margin-right: 5px;
+  margin-top: 15px;
+}
+
+
+.g9999 {
+
+  color:white;
+  font-family:'Times New Roman', Times, serif;
+  margin-top: 10px;
+
+}
+
+.g99999 {
+
+  color:white;
+  font-family:'Times New Roman', Times, serif;
+  margin-top: 10px;
+
+}
+
+
+.block {
+  display: flex;
+  justify-content: center;
+  gap:10px;
+  margin-top: 80px;
+  margin-right: 240px;
+  padding-top: 10px;
+}
+
+.g9 {
+  display:inline-flex;
+ margin-top: -300px;
+ margin-right: 400px;
+
+
+
+}
+
+
+.imgs {
+
+    display: flex;
+  flex-direction: row;
+  justify-content: center;
+  background-image: linear-gradient(to left, #1e3c36, rgba(0, 0, 0, 0.8));
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  height: 180px;
+  width: 100%;
+align-items: center;
+
+}
+
+.rot {
+  position: absolute;
+  opacity: 40%;
+
+}
